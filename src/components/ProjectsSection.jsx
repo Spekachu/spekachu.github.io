@@ -3,6 +3,17 @@ import { ExternalLink, ArrowUpRight } from 'lucide-react';
 
 const FEATURED_PROJECTS = [
   {
+    badge: 'Interactive Spatial Planner · Angular 19 + SVG',
+    title: 'GuildCraft',
+    description:
+      'An interactive 2D permaculture yard and food forest guild planner. Drag and place regional species on a 10m × 8m garden grid to see real-time northward shade casting, companion synergy lines, full-sun shade warnings, ecological function coverage, and a live 12-month harvest calendar.',
+    liveLink: 'https://spekachu.github.io/GuildCraft/',
+    repoLink: 'https://github.com/Spekachu/GuildCraft',
+    imgSrc: '/assets/project-screenshots/guildcraft.jpg',
+    altText: 'GuildCraft interactive 2D permaculture garden blueprint',
+    tags: ['TypeScript', 'Angular 19', 'SVG Spatial Tool', 'Tailwind CSS', 'Data Viz'],
+  },
+  {
     badge: 'Interactive Data Viz · Angular 19 + Custom SVG',
     title: "Forager's Wheel",
     description:
