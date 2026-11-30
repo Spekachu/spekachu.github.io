@@ -3,7 +3,18 @@ import { ExternalLink, ArrowUpRight } from 'lucide-react';
 
 const FEATURED_PROJECTS = [
   {
-    badge: '3D Permaculture Adventure · Angular + Three.js',
+    badge: 'Interactive Data Viz · Angular 19 + Custom SVG',
+    title: "Forager's Wheel",
+    description:
+      'An interactive 12-month radial seasonal foraging almanac for Central Europe and Austria. Explore 18 wild edibles with dual English and German/Austrian names (Bärlauch, Eierschwammerl, Dirndl), filter by habitat and category, inspect look-alike safety warnings and honorable harvest tips, and track species spotted in the wild.',
+    liveLink: 'https://spekachu.github.io/Foragers-Wheel/',
+    repoLink: 'https://github.com/Spekachu/Foragers-Wheel',
+    imgSrc: '/assets/project-screenshots/foragers-wheel.jpg',
+    altText: "Forager's Wheel radial seasonal foraging almanac",
+    tags: ['TypeScript', 'Angular 19', 'SVG Data Viz', 'Tailwind CSS', 'EN / DE'],
+  },
+  {
+    badge: '2.5D & 3D Permaculture Adventure · Angular + Three.js',
     title: 'Lost Gardens',
     description:
       'An interactive 3D food forest and village adventure built with Modern Angular (Standalone + Signals, zoneless) and Three.js. Step into the boots of a young villager learning from Elders how 7-layer plant guilds share nitrogen, minerals, and shade—toggle 3D Forest Sense overlays, advance seasons, and lead village toddlers on foraging walks.',
