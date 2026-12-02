@@ -32,8 +32,8 @@ const HeroSection = () => {
 
             <p className="text-base sm:text-lg text-[#4b5f58] dark:text-[#9bb3aa] leading-relaxed max-w-xl">
               Full-stack engineer crafting modern TypeScript, Angular, React, and C#/.NET
-              applications—combining thoughtful frontend design with practical engineering and
-              AI-accelerated workflows.
+              applications—bridging UI/UX design, product development, quality assurance, and
+              AI-accelerated engineering.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">

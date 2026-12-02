@@ -2,19 +2,21 @@ import React from 'react';
 
 const SKILL_GROUPS = [
   {
-    title: 'Frontend & UI',
-    subtitle: 'Modern interfaces, state & data visualization',
+    title: 'Frontend & UI/UX',
+    subtitle: 'Interfaces, interaction design & visual systems',
     skills: [
       'TypeScript',
       'Angular',
       'React',
       'Next.js',
       'JavaScript (ES6+)',
+      'Three.js',
       'HTML5',
       'CSS3 / SCSS',
       'Tailwind CSS',
-      'Bootstrap',
       'Responsive Design',
+      'UI/UX Design',
+      'Interactive Prototyping',
     ],
   },
   {
@@ -33,28 +35,31 @@ const SKILL_GROUPS = [
     ],
   },
   {
-    title: 'Tooling & AI Workflow',
-    subtitle: 'Shipping faster with modern dev infrastructure',
+    title: 'Product, Delivery & Quality',
+    subtitle: 'End-to-end product thinking, coordination & testing',
     skills: [
-      'AI Development Tools',
-      'Git & GitHub',
-      'Docker',
-      'Vite',
-      'VS Code',
-      'LocalWP',
-      'Papertrail',
+      'Product Development',
+      'Project Management',
+      'Quality Assurance (QA)',
+      'Usability Testing',
+      'User-Centered Iteration',
+      'Scope & Roadmap Planning',
+      'Cross-Functional Collaboration',
+      'Technical Documentation',
     ],
   },
   {
-    title: 'Core Engineering',
-    subtitle: 'Foundations & collaborative delivery',
+    title: 'Engineering & AI Workflow',
+    subtitle: 'Architecture, reliability & modern dev tooling',
     skills: [
-      'Algorithms',
-      'Data Structures',
+      'AI-Assisted Engineering',
+      'Git & GitHub',
+      'Docker',
+      'Vite',
+      'Component Architecture',
       'Legacy Refactoring',
       'Process Automation',
-      'Component Architecture',
-      'Technical Documentation',
+      'Algorithms & Data Structures',
     ],
   },
 ];
@@ -64,7 +69,7 @@ const SkillsSection = () => {
     <section id="skills" className="py-16 sm:py-20 border-t border-[#e4e8e4]/70 dark:border-[#1d352d]/70">
       <div className="portfolio-container">
         <p className="section-eyebrow">05 / Skills</p>
-        <h2 className="section-title">Technologies &amp; toolkit</h2>
+        <h2 className="section-title">Skills &amp; toolkit</h2>
 
         <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
           {SKILL_GROUPS.map((group) => (

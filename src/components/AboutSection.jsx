@@ -12,8 +12,8 @@ const AboutSection = () => {
           <div className="lg:col-span-5">
             <p className="font-display text-xl sm:text-2xl font-semibold leading-snug text-[#0b2e23] dark:text-[#edf3f0]">
               A versatile <span className="text-[#10996d] dark:text-[#6ac9a2]">Software Developer</span> with
-              a strong foundation in <span className="text-[#10996d] dark:text-[#6ac9a2]">Frontend Web Development</span> and
-              full-stack architecture.
+              a strong foundation in <span className="text-[#10996d] dark:text-[#6ac9a2]">Frontend &amp; UI/UX</span>,
+              full-stack architecture, and end-to-end product delivery.
             </p>
           </div>
 
