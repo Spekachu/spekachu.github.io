@@ -1,9 +1,10 @@
 import React from 'react';
+import { Award, ExternalLink } from 'lucide-react';
 
 const SKILL_GROUPS = [
   {
-    title: 'Frontend & UI/UX',
-    subtitle: 'Interfaces, interaction design & visual systems',
+    title: 'Frontend & UI/UX Architecture',
+    subtitle: 'Interactive interfaces, data visualization & design systems',
     skills: [
       'TypeScript',
       'Angular',
@@ -14,52 +15,52 @@ const SKILL_GROUPS = [
       'HTML5',
       'CSS3 / SCSS',
       'Tailwind CSS',
-      'Responsive Design',
       'UI/UX Design',
       'Interactive Prototyping',
+      'Responsive Systems',
     ],
   },
   {
-    title: 'Backend & Data',
-    subtitle: 'APIs, relational databases & web platforms',
+    title: 'Backend, APIs & Data',
+    subtitle: 'Full-stack services, enterprise integrations & relational data',
     skills: [
       'C# / .NET',
       'ASP.NET',
       'Node.js',
       'Express',
+      'REST API Design',
       'SQL',
+      'SQL Server (SSMS)',
       'PostgreSQL',
-      'REST APIs',
-      'PHP',
-      'WordPress',
+      'Legacy Modernization',
     ],
   },
   {
-    title: 'Product, Delivery & Quality',
-    subtitle: 'End-to-end product thinking, coordination & testing',
+    title: 'Product, Solutions & Quality',
+    subtitle: 'Customer-facing architecture, delivery & usability rigor',
     skills: [
       'Product Development',
+      'Enterprise Solutions Architecture',
+      'Technical Account Leadership',
       'Project Management',
       'Quality Assurance (QA)',
       'Usability Testing',
-      'User-Centered Iteration',
-      'Scope & Roadmap Planning',
-      'Cross-Functional Collaboration',
+      'Workflow Automation',
       'Technical Documentation',
     ],
   },
   {
     title: 'Engineering & AI Workflow',
-    subtitle: 'Architecture, reliability & modern dev tooling',
+    subtitle: 'Modern dev velocity, modular architecture & foundations',
     skills: [
       'AI-Assisted Engineering',
       'Git & GitHub',
       'Docker',
       'Vite',
       'Component Architecture',
-      'Legacy Refactoring',
-      'Process Automation',
+      'Performance Optimization',
       'Algorithms & Data Structures',
+      'Cross-Functional Agile',
     ],
   },
 ];
@@ -69,7 +70,7 @@ const SkillsSection = () => {
     <section id="skills" className="py-16 sm:py-20 border-t border-[#e4e8e4]/70 dark:border-[#1d352d]/70">
       <div className="portfolio-container">
         <p className="section-eyebrow">05 / Skills</p>
-        <h2 className="section-title">Skills &amp; toolkit</h2>
+        <h2 className="section-title">Technical &amp; product toolkit</h2>
 
         <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
           {SKILL_GROUPS.map((group) => (
@@ -89,6 +90,32 @@ const SkillsSection = () => {
               </ul>
             </div>
           ))}
+        </div>
+
+        <div className="mt-6 surface-card p-5 sm:px-7 flex flex-wrap items-center justify-between gap-4">
+          <div className="flex items-center gap-3.5">
+            <div className="p-2.5 rounded-xl bg-[#eef4f1] dark:bg-[#162d25] text-[#10996d] dark:text-[#6ac9a2] shrink-0">
+              <Award className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="font-display font-bold text-sm sm:text-base text-[#0b2e23] dark:text-[#edf3f0]">
+                Mastering Algorithms &amp; Data Structures in JavaScript
+              </p>
+              <p className="text-xs sm:text-sm text-[#4b5f58] dark:text-[#9bb3aa]">
+                CodeSignal Verified Engineering Path · Algorithmic problem solving &amp; complexity optimization
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="https://learn.codesignal.com/certificates/cm0ezx2je001khgzalxcunriy/course-paths/10"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#10996d] dark:text-[#6ac9a2] hover:underline"
+          >
+            Verify Credential
+            <ExternalLink className="w-3.5 h-3.5" />
+          </a>
         </div>
       </div>
     </section>

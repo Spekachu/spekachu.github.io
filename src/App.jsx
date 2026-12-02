@@ -7,10 +7,10 @@ import ExperienceSection from './components/ExperienceSection.jsx';
 import ReviewsSection from './components/ReviewsSection.jsx';
 import ProjectsSection from './components/ProjectsSection.jsx';
 import SkillsSection from './components/SkillsSection.jsx';
-import CertificationsSection from './components/CertificationsSection.jsx';
+import ContactSection from './components/ContactSection.jsx';
 import Footer from './components/Footer.jsx';
 
-const SECTION_IDS = ['about', 'experience', 'reviews', 'projects', 'skills', 'certifications'];
+const SECTION_IDS = ['about', 'experience', 'reviews', 'projects', 'skills', 'contact'];
 
 export default function App() {
   const [isDark, setIsDark] = useState(() =>
@@ -73,7 +73,7 @@ export default function App() {
         <ReviewsSection />
         <ProjectsSection />
         <SkillsSection />
-        <CertificationsSection />
+        <ContactSection />
       </main>
 
       <Footer />

@@ -3,48 +3,48 @@ import { ExternalLink, ArrowUpRight } from 'lucide-react';
 
 const FEATURED_PROJECTS = [
   {
-    badge: '3D Watercolor Guild Studio · Angular 19 + Three.js',
+    badge: '3D Spatial Planning Studio · Angular 19 + Three.js',
     title: 'GuildCraft',
     description:
-      'An interactive 3D watercolor permaculture and homestead guild planner with 28 hand-painted species and 19 starter guilds. Arrange plants across custom beds to inspect northward canopy shade, clickable companion synergy arcs, soil compatibility, growth maturity, a 12-month harvest calendar, and printable top-down blueprints & nursery lists.',
+      'An interactive 3D permaculture and ecological spatial planner modeling 28 species and 19 starter guilds. Features real-time northward solar canopy shade, clickable companion-plant synergy graphs, soil & climate diagnostics, a 12-month harvest calendar, and printable top-down SVG blueprints.',
     liveLink: 'https://spekachu.github.io/GuildCraft/',
     repoLink: 'https://github.com/Spekachu/GuildCraft',
     imgSrc: '/assets/project-screenshots/guildcraft.jpg',
     altText: 'GuildCraft 3D watercolor permaculture garden planner',
-    tags: ['TypeScript', 'Angular 19', 'Three.js', 'Tailwind CSS', 'Data Viz'],
+    tags: ['TypeScript', 'Angular 19', 'Three.js', 'Spatial UI/UX', 'SVG Blueprints'],
   },
   {
-    badge: 'Seasonal Field Guide & Timeline · Angular 19',
+    badge: 'Bilingual Seasonal Timeline · Product & UX Iteration',
     title: "Forager's Almanac",
     description:
-      'An interactive 12-month seasonal foraging almanac and timeline for Central Europe and Austria. Explore 18 wild edibles with vintage botanical plates, dual English and German/Austrian names (Bärlauch, Eierschwammerl, Dirndl), instant search, look-alike safety warnings, honorable harvest tips, and a personal spotted tracker.',
+      'A bilingual (EN / DE) 12-month seasonal foraging guide and interactive timeline for Central Europe. Evolved through usability iteration—replacing a dense concentric wheel with an intuitive month-strip, field cards, instant search, look-alike safety warnings, and persistent field tracking.',
     liveLink: 'https://spekachu.github.io/Foragers-Wheel/',
     repoLink: 'https://github.com/Spekachu/Foragers-Wheel',
     imgSrc: '/assets/project-screenshots/foragers-wheel.jpg',
     altText: "Forager's Almanac watercolor botanical field guide illustration",
-    tags: ['TypeScript', 'Angular 19', '12-Month Timeline', 'Tailwind CSS', 'EN / DE'],
+    tags: ['TypeScript', 'Angular 19', 'UI/UX Redesign', 'Data Visualization', 'EN / DE'],
   },
   {
-    badge: 'Watercolor Paper-Cutout 3D World · Angular + Three.js',
+    badge: 'Interactive 2.5D-in-3D World · Custom WebGL & Audio',
     title: 'Lost Gardens',
     description:
-      'An intimate 2.5D-in-3D watercolor paper-cutout food forest village built with Angular 19 and Three.js. Wander the meadow glade, learn 7-layer plant guilds from the three Elders, toggle Forest Sense overlays, advance seasons, listen to procedural woodland ambience, and lead toddlers Pip & Milo on foraging walks.',
+      'An explorable 2.5D-in-3D watercolor paper-cutout food forest built with Angular 19 and Three.js. Engineered custom billboard depth sorting, viewport-edge foreground parting, seasonal ecosystem state, interactive guild quests, and procedural Web Audio woodland synthesis.',
     liveLink: 'https://spekachu.github.io/Lost-Gardens/',
     repoLink: 'https://github.com/Spekachu/Lost-Gardens',
     imgSrc: '/assets/project-screenshots/lost-gardens.jpg',
     altText: 'Lost Gardens watercolor paper-cutout food forest village',
-    tags: ['TypeScript', 'Angular 19', 'Three.js', 'Web Audio', 'Tailwind CSS'],
+    tags: ['TypeScript', 'Angular 19', 'Three.js', 'Web Audio API', 'State Architecture'],
   },
   {
-    badge: 'Full-Stack Web App · Language Learning',
+    badge: 'Full-Stack Spatial Learning Platform · React + Node',
     title: 'Word Wanderer',
     description:
-      'Interactive visual vocabulary map for language learners across English, German, French, and Spanish. Pan and zoom through curated word maps filtered by CEFR level and part of speech, personalize words with emoji stickers and color highlights, and practice pronunciation with built-in speech synthesis.',
+      'Full-stack visual vocabulary platform mapping curated language lists across English, German, French, and Spanish. Pan and zoom through spatial word clusters filtered by CEFR level and part of speech, add custom annotations, and practice pronunciation via speech synthesis.',
     liveLink: 'https://word-wanderer.onrender.com/',
     repoLink: 'https://github.com/Spekachu/Word-Wanderer',
     imgSrc: '/assets/project-screenshots/word-wanderer.png',
     altText: 'Word Wanderer interactive vocabulary map screenshot',
-    tags: ['React', 'Node.js', 'Express', 'Tailwind CSS', 'Web Speech API'],
+    tags: ['React', 'Node.js', 'Express', 'REST API', 'Web Speech API'],
   },
 ];
 
@@ -53,10 +53,10 @@ const ProjectsSection = () => {
     <section id="projects" className="py-16 sm:py-20 border-t border-[#e4e8e4]/70 dark:border-[#1d352d]/70">
       <div className="portfolio-container">
         <p className="section-eyebrow">04 / Projects</p>
-        <h2 className="section-title">Featured projects</h2>
+        <h2 className="section-title">Selected product &amp; engineering work</h2>
         <p className="mt-3 text-[#4b5f58] dark:text-[#9bb3aa] max-w-2xl">
-          Most of my day-to-day engineering lives inside proprietary company platforms. Here are
-          personal projects I designed and built from scratch.
+          Alongside proprietary enterprise platforms, I design and ship complete 0-to-1 interactive
+          applications—owning product concept, UI/UX iteration, architecture, and deployment.
         </p>
 
         <div className="mt-10 space-y-8">
@@ -108,7 +108,7 @@ const ProjectsSection = () => {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0b2e23] text-white dark:bg-[#6ac9a2] dark:text-[#071f17] text-sm font-medium hover:opacity-90 transition-opacity"
                     >
-                      Live Demo
+                      Live App
                       <ExternalLink className="w-3.5 h-3.5" />
                     </a>
                     <a

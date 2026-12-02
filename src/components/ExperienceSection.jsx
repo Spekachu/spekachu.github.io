@@ -3,87 +3,79 @@ import { Calendar, MapPin, ExternalLink, ChevronDown } from 'lucide-react';
 
 const EXPERIENCE_LIST = [
   {
-    company: 'Ruth',
+    company: 'Ruth IT Solutions',
     link: 'https://ruth.careers',
-    role: 'Software Developer',
+    role: 'Full-Stack Software Engineer · Frontend Architecture Lead',
     date: "Nov '24 — Present",
     location: 'Graz, Austria',
-    tags: ['TypeScript', 'Angular', 'C# / .NET', 'SQL', 'AI Workflow'],
+    tags: ['TypeScript', 'Angular', 'C# / .NET', 'REST APIs', 'SQL', 'AI Workflow'],
     bullets: [
       {
-        lead: 'Platform & Matching Engineering',
-        text: "Part of the engineering team responsible for developing Ruth's matching algorithm and software platform.",
+        lead: 'End-to-End Frontend Leadership',
+        text: 'Own frontend product engineering from UX research and interactive prototyping through production deployment, continuously shipping intuitive ways for recruiting teams to explore candidate and vacancy data.',
       },
       {
-        lead: 'Interactive Data Visualization & Angular Migration',
-        text: 'Built a highly custom interactive TypeScript application to visualize candidates and their match results against vacancies, then migrated and modernized it into Angular.',
+        lead: 'Interactive Matching Platform & Angular Migration',
+        text: 'Designed and built a custom interactive TypeScript data-visualization application to evaluate candidate-to-vacancy matching algorithms, then architected its migration into modern Angular.',
       },
       {
-        lead: 'Full-Stack Delivery',
-        text: 'End-to-end feature development across TypeScript, modern Angular, C#/.NET, and SQL.',
+        lead: 'Psychometric Data & Reporting Pipelines',
+        text: 'Engineered full-stack features across C#/.NET, TypeScript, REST APIs, and SQL converting complex psychometric assessment datasets into structured, decision-ready analytical reports.',
       },
       {
-        lead: 'AI-Assisted Development',
-        text: 'Regularly leverage AI development tools as part of the engineering workflow to accelerate prototyping, refactoring, and delivery.',
+        lead: 'Legacy Modernization & AI-Accelerated Delivery',
+        text: 'Modernized legacy platform modules, optimized large-dataset rendering performance, and embedded AI-assisted engineering workflows across prototyping, refactoring, and QA.',
       },
     ],
   },
   {
     company: 'Impartner',
     link: 'https://impartner.com',
-    role: 'Web Developer / Technical Account Manager',
+    role: 'Full-Stack Developer & Enterprise Technical Account Manager',
     date: "Oct '20 — Sep '24",
-    location: 'SLC, Utah, USA & Graz, Austria',
-    tags: ['JavaScript', 'C# / .NET', 'HTML / CSS', 'REST APIs', 'Automation'],
+    location: 'Salt Lake City, UT & Graz, Austria',
+    tags: ['JavaScript', 'C# / ASP.NET', 'REST APIs', 'Enterprise Solutions', 'UI/UX', 'Automation'],
     bullets: [
       {
-        lead: 'Client Support & Legacy Code Management',
-        text: 'Managed and resolved support tickets for enterprise client portals, refactoring legacy code for improved efficiency, maintainability, and scalability.',
+        lead: 'Flagship Fortune-500 Technical Lead (Xerox)',
+        text: "Served as dedicated technical lead and solution designer for Impartner's largest, most complex strategic enterprise account, partnering directly with client directors, product owners, and PMP project managers.",
       },
       {
-        lead: 'UI/UX Enhancements',
-        text: 'Implemented modern styling and responsive layouts to elevate client portal designs, user experience, and customer satisfaction.',
+        lead: 'Sole Frontend & UX Owner',
+        text: 'Directed UX/UI architecture, responsive component systems, and modernization of legacy C# / ASP.NET applications across high-visibility enterprise Partner Relationship Management (PRM) portals.',
       },
       {
-        lead: 'API Development & Integration',
-        text: 'Designed and integrated APIs to expand portal functionality and streamline data exchange across customer systems.',
+        lead: 'Workflow Automation (10+ Hours/Week Saved)',
+        text: 'Designed and deployed 5+ automated portal workflows and custom validation forms that eliminated manual back-office bottlenecks, saving internal and customer teams 10+ hours per week while improving compliance.',
       },
       {
-        lead: 'Custom Forms & Process Automation',
-        text: 'Developed custom forms and automated workflows that reduced back-office workload and delivered faster, more accurate results to partners.',
-      },
-      {
-        lead: 'Documentation & Knowledge Sharing',
-        text: 'Created and maintained comprehensive technical documentation for processes, troubleshooting, and onboarding.',
+        lead: 'Enterprise API Integrations & Client Enablement',
+        text: 'Built and integrated REST APIs to synchronize partner and CRM data across enterprise ecosystems, authoring comprehensive documentation and training client product owners for self-sufficiency.',
       },
     ],
   },
   {
     company: 'Scorpion',
     link: 'https://scorpion.co',
-    role: 'Frontend Developer',
+    role: 'Frontend Web Developer',
     date: "Mar '16 — Nov '17",
-    location: 'Valencia, California, USA',
-    tags: ['HTML', 'CSS / SCSS', 'JavaScript', 'Component Systems'],
+    location: 'Valencia, CA, USA',
+    tags: ['JavaScript', 'HTML5', 'CSS / SCSS', 'Component Systems', 'Internal Tools'],
     bullets: [
       {
-        lead: 'Client Support to Core Dev Team',
-        text: 'Started as a Tech Services Representative resolving bugs for client sites and quickly moved into the development team for custom design implementations.',
+        lead: 'Modular Component Architecture (50% Faster Delivery)',
+        text: 'Promoted rapidly into core engineering based on performance; architected reusable master templates and modular UI components that accelerated new client page builds by 50%.',
       },
       {
-        lead: 'Reusable Component Architecture',
-        text: 'Designed and maintained reusable master templates with swappable components.',
-      },
-      {
-        lead: 'Internal Visual Mockup Tool',
-        text: 'Built a visual tool enabling project managers to rapidly mock up new landing pages from the reusable component library.',
+        lead: 'Internal No-Code Visual Prototyping Tool',
+        text: 'Designed and built a drag-and-drop visual mockup builder enabling project managers to assemble interactive landing-page prototypes directly from the component library without writing code.',
       },
     ],
   },
 ];
 
 const ExperienceSection = () => {
-  const [expanded, setExpanded] = useState({ 0: true });
+  const [expanded, setExpanded] = useState({ 0: true, 1: true, 2: true });
 
   const toggleItem = (idx) => {
     setExpanded((prev) => ({ ...prev, [idx]: !prev[idx] }));
@@ -93,7 +85,7 @@ const ExperienceSection = () => {
     <section id="experience" className="py-16 sm:py-20 border-t border-[#e4e8e4]/70 dark:border-[#1d352d]/70">
       <div className="portfolio-container">
         <p className="section-eyebrow">02 / Experience</p>
-        <h2 className="section-title">Where I've worked</h2>
+        <h2 className="section-title">Professional track record</h2>
 
         <div className="mt-10 relative space-y-6 before:hidden sm:before:block before:absolute before:left-[11px] before:top-3 before:bottom-3 before:w-px before:bg-[#dce7e1] dark:before:bg-[#1d352d]">
           {EXPERIENCE_LIST.map((item, idx) => {

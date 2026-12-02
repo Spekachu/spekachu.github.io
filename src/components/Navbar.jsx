@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Sun, Moon } from 'lucide-react';
+import { Menu, X, Sun, Moon, FileText } from 'lucide-react';
 
 const NAV_ITEMS = [
   { id: 'about', label: 'About' },
   { id: 'experience', label: 'Experience' },
-  { id: 'reviews', label: 'Reviews' },
+  { id: 'reviews', label: 'Endorsements' },
   { id: 'projects', label: 'Projects' },
   { id: 'skills', label: 'Skills' },
-  { id: 'certifications', label: 'Certifications' },
+  { id: 'contact', label: 'Contact' },
 ];
 
 const Navbar = ({ isDark, onToggleTheme, activeSection }) => {
@@ -57,17 +57,36 @@ const Navbar = ({ isDark, onToggleTheme, activeSection }) => {
             );
           })}
 
+          <a
+            href="/assets/Spencer_Johnson_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ml-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#0b2e23] text-white dark:bg-[#6ac9a2] dark:text-[#071f17] text-xs font-semibold hover:opacity-90 transition-opacity"
+          >
+            <FileText className="w-3.5 h-3.5" />
+            Resume
+          </a>
+
           <button
             type="button"
             onClick={onToggleTheme}
             aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-            className="ml-3 p-2 rounded-lg text-[#4b5f58] dark:text-[#9bb3aa] hover:text-[#0b2e23] dark:hover:text-[#edf3f0] hover:bg-[#eef4f1] dark:hover:bg-[#162d25] transition-colors"
+            className="ml-1.5 p-2 rounded-lg text-[#4b5f58] dark:text-[#9bb3aa] hover:text-[#0b2e23] dark:hover:text-[#edf3f0] hover:bg-[#eef4f1] dark:hover:bg-[#162d25] transition-colors"
           >
             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
           </button>
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
+          <a
+            href="/assets/Spencer_Johnson_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-[#0b2e23] text-white dark:bg-[#6ac9a2] dark:text-[#071f17] text-xs font-semibold"
+          >
+            <FileText className="w-3.5 h-3.5" />
+            CV
+          </a>
           <button
             type="button"
             onClick={onToggleTheme}

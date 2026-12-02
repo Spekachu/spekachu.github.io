@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDownRight, MapPin } from 'lucide-react';
+import { ArrowDownRight, MapPin, FileText, Mail, ShieldCheck } from 'lucide-react';
 
 const GithubIcon = ({ className = 'w-5 h-5' }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
@@ -13,45 +13,71 @@ const LinkedinIcon = ({ className = 'w-5 h-5' }) => (
   </svg>
 );
 
+const HERO_STATS = [
+  { value: '7+ Years', label: 'Full-Stack & UI/UX Delivery' },
+  { value: 'Fortune 500', label: 'Flagship Tech Lead (Xerox)' },
+  { value: 'US + EU', label: 'Dual Work Authorization' },
+];
+
 const HeroSection = () => {
   return (
     <section id="home" className="pt-10 pb-16 sm:pt-16 sm:pb-24">
       <div className="portfolio-container">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-center">
           <div className="md:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 font-mono text-xs text-[#4b5f58] dark:text-[#9bb3aa]">
-              <MapPin className="w-3.5 h-3.5 text-[#10996d] dark:text-[#6ac9a2]" />
-              <span>Software Developer · Graz, Austria</span>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#eef4f1] dark:bg-[#162d25] border border-[#dce7e1] dark:border-[#234338] font-mono text-xs text-[#164a38] dark:text-[#a8e2c9]">
+                <MapPin className="w-3.5 h-3.5 text-[#10996d] dark:text-[#6ac9a2]" />
+                Austria (CET) · Remote US &amp; EMEA
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#eef4f1] dark:bg-[#162d25] border border-[#dce7e1] dark:border-[#234338] font-mono text-xs text-[#164a38] dark:text-[#a8e2c9]">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#10996d] dark:text-[#6ac9a2]" />
+                US Citizen &amp; EU Work Permit
+              </span>
             </div>
 
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.08] text-[#0b2e23] dark:text-[#edf3f0]">
-              Meet <span className="text-[#10996d] dark:text-[#6ac9a2]">Spencer</span>,
-              <br />
-              a creative software developer.
+            <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight leading-[1.08] text-[#0b2e23] dark:text-[#edf3f0]">
+              Spencer Johnson
+              <span className="block mt-2 text-2xl sm:text-3xl lg:text-[2.15rem] font-bold text-[#10996d] dark:text-[#6ac9a2]">
+                Senior Full-Stack &amp; Solutions Engineer
+              </span>
             </h1>
 
             <p className="text-base sm:text-lg text-[#4b5f58] dark:text-[#9bb3aa] leading-relaxed max-w-xl">
-              Full-stack engineer crafting modern TypeScript, Angular, React, and C#/.NET
-              applications—bridging UI/UX design, product development, quality assurance, and
-              AI-accelerated engineering.
+              Product-minded engineer building data-intensive{' '}
+              <strong className="font-semibold text-[#0b2e23] dark:text-[#edf3f0]">
+                TypeScript, Angular, React, and C#/.NET
+              </strong>{' '}
+              applications—combining end-to-end UI/UX ownership with Fortune-500 enterprise
+              solutions architecture and AI-accelerated delivery.
             </p>
 
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+            <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
-                href="#projects"
+                href="/assets/Spencer_Johnson_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0b2e23] text-white dark:bg-[#6ac9a2] dark:text-[#071f17] font-medium text-sm hover:opacity-90 transition-opacity"
               >
-                Explore Projects
-                <ArrowDownRight className="w-4 h-4" />
+                <FileText className="w-4 h-4" />
+                View Resume
               </a>
               <a
-                href="#experience"
+                href="#projects"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-[#d4ddd8] dark:border-[#234338] text-[#0b2e23] dark:text-[#edf3f0] font-medium text-sm hover:bg-[#eef4f1] dark:hover:bg-[#162d25] transition-colors"
               >
-                Experience
+                Explore Work
+                <ArrowDownRight className="w-4 h-4" />
               </a>
 
-              <div className="flex items-center gap-1 ml-1">
+              <div className="flex items-center gap-1 ml-0.5">
+                <a
+                  href="mailto:spencerj921@gmail.com"
+                  aria-label="Email Spencer Johnson"
+                  className="p-2.5 rounded-xl text-[#4b5f58] dark:text-[#9bb3aa] hover:text-[#0b2e23] dark:hover:text-[#edf3f0] hover:bg-[#eef4f1] dark:hover:bg-[#162d25] transition-colors"
+                >
+                  <Mail className="w-5 h-5" />
+                </a>
                 <a
                   href="https://github.com/Spekachu"
                   target="_blank"
@@ -71,6 +97,19 @@ const HeroSection = () => {
                   <LinkedinIcon className="w-5 h-5" />
                 </a>
               </div>
+            </div>
+
+            <div className="pt-4 grid grid-cols-3 gap-3 sm:gap-4 border-t border-[#e4e8e4]/80 dark:border-[#1d352d]/80 max-w-xl">
+              {HERO_STATS.map((stat) => (
+                <div key={stat.value}>
+                  <p className="font-display text-base sm:text-lg font-bold text-[#0b2e23] dark:text-[#edf3f0]">
+                    {stat.value}
+                  </p>
+                  <p className="text-xs text-[#4b5f58] dark:text-[#9bb3aa] mt-0.5 leading-snug">
+                    {stat.label}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
 
