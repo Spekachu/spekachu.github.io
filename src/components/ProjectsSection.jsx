@@ -3,37 +3,37 @@ import { ExternalLink, ArrowUpRight } from 'lucide-react';
 
 const FEATURED_PROJECTS = [
   {
-    badge: 'Interactive Spatial Planner · Angular 19 + SVG',
+    badge: '3D Watercolor Guild Studio · Angular 19 + Three.js',
     title: 'GuildCraft',
     description:
-      'An interactive 2D permaculture yard and food forest guild planner. Drag and place regional species on a 10m × 8m garden grid to see real-time northward shade casting, companion synergy lines, full-sun shade warnings, ecological function coverage, and a live 12-month harvest calendar.',
+      'An interactive 3D watercolor permaculture and homestead guild planner with 28 hand-painted species and 19 starter guilds. Arrange plants across custom beds to inspect northward canopy shade, clickable companion synergy arcs, soil compatibility, growth maturity, a 12-month harvest calendar, and printable top-down blueprints & nursery lists.',
     liveLink: 'https://spekachu.github.io/GuildCraft/',
     repoLink: 'https://github.com/Spekachu/GuildCraft',
     imgSrc: '/assets/project-screenshots/guildcraft.jpg',
-    altText: 'GuildCraft interactive 2D permaculture garden blueprint',
-    tags: ['TypeScript', 'Angular 19', 'SVG Spatial Tool', 'Tailwind CSS', 'Data Viz'],
+    altText: 'GuildCraft 3D watercolor permaculture garden planner',
+    tags: ['TypeScript', 'Angular 19', 'Three.js', 'Tailwind CSS', 'Data Viz'],
   },
   {
-    badge: 'Interactive Data Viz · Angular 19 + Custom SVG',
-    title: "Forager's Wheel",
+    badge: 'Seasonal Field Guide & Timeline · Angular 19',
+    title: "Forager's Almanac",
     description:
-      'An interactive 12-month radial seasonal foraging almanac for Central Europe and Austria. Explore 18 wild edibles with dual English and German/Austrian names (Bärlauch, Eierschwammerl, Dirndl), filter by habitat and category, inspect look-alike safety warnings and honorable harvest tips, and track species spotted in the wild.',
+      'An interactive 12-month seasonal foraging almanac and timeline for Central Europe and Austria. Explore 18 wild edibles with vintage botanical plates, dual English and German/Austrian names (Bärlauch, Eierschwammerl, Dirndl), instant search, look-alike safety warnings, honorable harvest tips, and a personal spotted tracker.',
     liveLink: 'https://spekachu.github.io/Foragers-Wheel/',
     repoLink: 'https://github.com/Spekachu/Foragers-Wheel',
     imgSrc: '/assets/project-screenshots/foragers-wheel.jpg',
-    altText: "Forager's Wheel radial seasonal foraging almanac",
-    tags: ['TypeScript', 'Angular 19', 'SVG Data Viz', 'Tailwind CSS', 'EN / DE'],
+    altText: "Forager's Almanac watercolor botanical field guide illustration",
+    tags: ['TypeScript', 'Angular 19', '12-Month Timeline', 'Tailwind CSS', 'EN / DE'],
   },
   {
-    badge: '2.5D & 3D Permaculture Adventure · Angular + Three.js',
+    badge: 'Watercolor Paper-Cutout 3D World · Angular + Three.js',
     title: 'Lost Gardens',
     description:
-      'An interactive 3D food forest and village adventure built with Modern Angular (Standalone + Signals, zoneless) and Three.js. Step into the boots of a young villager learning from Elders how 7-layer plant guilds share nitrogen, minerals, and shade—toggle 3D Forest Sense overlays, advance seasons, and lead village toddlers on foraging walks.',
+      'An intimate 2.5D-in-3D watercolor paper-cutout food forest village built with Angular 19 and Three.js. Wander the meadow glade, learn 7-layer plant guilds from the three Elders, toggle Forest Sense overlays, advance seasons, listen to procedural woodland ambience, and lead toddlers Pip & Milo on foraging walks.',
     liveLink: 'https://spekachu.github.io/Lost-Gardens/',
     repoLink: 'https://github.com/Spekachu/Lost-Gardens',
     imgSrc: '/assets/project-screenshots/lost-gardens.jpg',
-    altText: 'Lost Gardens 3D food forest village diorama',
-    tags: ['TypeScript', 'Angular 19', 'Three.js', 'Tailwind CSS', '3D Simulation'],
+    altText: 'Lost Gardens watercolor paper-cutout food forest village',
+    tags: ['TypeScript', 'Angular 19', 'Three.js', 'Web Audio', 'Tailwind CSS'],
   },
   {
     badge: 'Full-Stack Web App · Language Learning',
