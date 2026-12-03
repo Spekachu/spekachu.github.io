@@ -3,6 +3,17 @@ import { ExternalLink, ArrowUpRight } from 'lucide-react';
 
 const FEATURED_PROJECTS = [
   {
+    badge: 'Multilingual Constellation Atlas · React 18',
+    title: 'Word Wanderer',
+    description:
+      'Interactive spatial vocabulary atlas mapping 1,085+ curated words and expressions across 6 languages (EN, DE, FR, ES, IT, PT), 10 situational themes, and 24 CEFR constellations (A1–C2). Features Island & serpentine Path layouts, semantic “Wander Next” discovery graphs, contextual example sentences, literal compound breakdowns, directional arrow-key hopping, and Quiz Mode.',
+    liveLink: 'https://spekachu.github.io/Word-Wanderer/',
+    repoLink: 'https://github.com/Spekachu/Word-Wanderer',
+    imgSrc: '/assets/project-screenshots/word-wanderer.png',
+    altText: 'Word Wanderer multilingual vocabulary constellation atlas',
+    tags: ['React 18', 'Spatial UI/UX', '6 Languages', '1,085+ Words', 'Web Speech API'],
+  },
+  {
     badge: '3D Spatial Planning Studio · Angular 19 + Three.js',
     title: 'GuildCraft',
     description:
@@ -34,17 +45,6 @@ const FEATURED_PROJECTS = [
     imgSrc: '/assets/project-screenshots/lost-gardens.jpg',
     altText: 'Lost Gardens watercolor paper-cutout food forest village',
     tags: ['TypeScript', 'Angular 19', 'Three.js', 'Web Audio API', 'State Architecture'],
-  },
-  {
-    badge: 'Multilingual Constellation Atlas · React 18',
-    title: 'Word Wanderer',
-    description:
-      'Interactive spatial vocabulary atlas mapping 1,085+ curated words and expressions across 6 languages (EN, DE, FR, ES, IT, PT), 10 situational themes, and 24 CEFR constellations (A1–C2). Features Island & serpentine Path layouts, semantic “Wander Next” discovery graphs, contextual example sentences, literal compound breakdowns, directional arrow-key hopping, and Quiz Mode.',
-    liveLink: 'https://spekachu.github.io/Word-Wanderer/',
-    repoLink: 'https://github.com/Spekachu/Word-Wanderer',
-    imgSrc: '/assets/project-screenshots/word-wanderer.png',
-    altText: 'Word Wanderer multilingual vocabulary constellation atlas',
-    tags: ['React 18', 'Spatial UI/UX', '6 Languages', '1,085+ Words', 'Web Speech API'],
   },
 ];
 
