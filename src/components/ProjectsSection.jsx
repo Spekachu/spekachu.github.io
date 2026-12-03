@@ -39,12 +39,12 @@ const FEATURED_PROJECTS = [
     badge: 'Multilingual Constellation Atlas · React 18',
     title: 'Word Wanderer',
     description:
-      'Interactive spatial vocabulary atlas mapping 610+ curated words and expressions across 6 languages (EN, DE, FR, ES, IT, PT) and 24 CEFR constellations (A1–C2). Features collision-free constellation layouts, 330+ literal compound breakdowns, instant global search, memory stickers, multi-speed speech synthesis, and an interactive Quiz Mode.',
+      'Interactive spatial vocabulary atlas mapping 1,085+ curated words and expressions across 6 languages (EN, DE, FR, ES, IT, PT), 10 situational themes, and 24 CEFR constellations (A1–C2). Features Island & serpentine Path layouts, semantic “Wander Next” discovery graphs, contextual example sentences, literal compound breakdowns, directional arrow-key hopping, and Quiz Mode.',
     liveLink: 'https://spekachu.github.io/Word-Wanderer/',
     repoLink: 'https://github.com/Spekachu/Word-Wanderer',
     imgSrc: '/assets/project-screenshots/word-wanderer.png',
     altText: 'Word Wanderer multilingual vocabulary constellation atlas',
-    tags: ['React 18', 'Spatial UI/UX', '6 Languages', 'Quiz Engine', 'Web Speech API'],
+    tags: ['React 18', 'Spatial UI/UX', '6 Languages', '1,085+ Words', 'Web Speech API'],
   },
 ];
 
