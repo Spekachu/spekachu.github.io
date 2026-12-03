@@ -36,15 +36,15 @@ const FEATURED_PROJECTS = [
     tags: ['TypeScript', 'Angular 19', 'Three.js', 'Web Audio API', 'State Architecture'],
   },
   {
-    badge: 'Full-Stack Spatial Learning Platform · React + Node',
+    badge: 'Multilingual Constellation Atlas · React 18',
     title: 'Word Wanderer',
     description:
-      'Full-stack visual vocabulary platform mapping curated language lists across English, German, French, and Spanish. Pan and zoom through spatial word clusters filtered by CEFR level and part of speech, add custom annotations, and practice pronunciation via speech synthesis.',
-    liveLink: 'https://word-wanderer.onrender.com/',
+      'Interactive spatial vocabulary atlas mapping 610+ curated words and expressions across 6 languages (EN, DE, FR, ES, IT, PT) and 24 CEFR constellations (A1–C2). Features collision-free constellation layouts, 330+ literal compound breakdowns, instant global search, memory stickers, multi-speed speech synthesis, and an interactive Quiz Mode.',
+    liveLink: 'https://spekachu.github.io/Word-Wanderer/',
     repoLink: 'https://github.com/Spekachu/Word-Wanderer',
     imgSrc: '/assets/project-screenshots/word-wanderer.png',
-    altText: 'Word Wanderer interactive vocabulary map screenshot',
-    tags: ['React', 'Node.js', 'Express', 'REST API', 'Web Speech API'],
+    altText: 'Word Wanderer multilingual vocabulary constellation atlas',
+    tags: ['React 18', 'Spatial UI/UX', '6 Languages', 'Quiz Engine', 'Web Speech API'],
   },
 ];
 
