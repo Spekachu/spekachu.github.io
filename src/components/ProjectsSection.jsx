@@ -3,15 +3,15 @@ import { ExternalLink, ArrowUpRight } from 'lucide-react';
 
 const FEATURED_PROJECTS = [
   {
-    badge: 'Multilingual Constellation Atlas · React 18',
+    badge: 'Multilingual Constellation Atlas · React 18 PWA',
     title: 'Word Wanderer',
     description:
-      'Interactive spatial vocabulary atlas mapping 2,530+ curated words and expressions across 6 languages (EN, DE, FR, ES, IT, PT), 10 situational themes, and 24 CEFR constellations (A1–C2). Features Island & serpentine Path layouts, semantic “Wander Next” discovery graphs, contextual example sentences, literal compound breakdowns, directional arrow-key hopping, and Quiz Mode.',
+      'Offline-first spatial vocabulary atlas mapping 2,578 curated words & expressions across 7 languages (EN, DE, FR, ES, IT, PT, JA — with kana & romaji), 20 situational themes, and 24 CEFR constellations (A1–C2). Features an Archipelago Path & compact bird’s-eye mode, emoji memory stickers & pastel highlights, spaced-repetition Quiz Mode, 36,000+ studio Neural TTS audio clips, and serverless QR/link device sync.',
     liveLink: 'https://spekachu.github.io/Word-Wanderer/',
     repoLink: 'https://github.com/Spekachu/Word-Wanderer',
     imgSrc: '/assets/project-screenshots/word-wanderer.png',
-    altText: 'Word Wanderer multilingual vocabulary constellation atlas',
-    tags: ['React 18', 'Spatial UI/UX', '6 Languages', '2,530+ Words', 'Web Speech API'],
+    altText: 'Word Wanderer interactive spatial vocabulary atlas across 7 languages',
+    tags: ['React 18', 'Offline PWA', '7 Languages', '2,578 Words', 'Neural TTS Audio', 'Spaced Repetition'],
   },
   {
     badge: '3D Spatial Planning Studio · Angular 19 + Three.js',
