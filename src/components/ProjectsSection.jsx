@@ -7,9 +7,9 @@ const FEATURED_PROJECTS = [
     title: 'Wayword',
     description:
       'Offline-first spatial vocabulary atlas mapping 2,760 curated words & expressions across 7 languages (EN, DE, FR, ES, IT, PT, JA — with kana & romaji), 21 situational themes, and 30 CEFR constellations (A1–C2, including Connectors). Features an Archipelago Path & compact bird’s-eye mode, emoji & hand-drawn SVG doodle stickers, memory hooks, pastel highlights, spaced-repetition Quiz Mode, 38,600+ studio Neural TTS audio clips, and serverless QR/link device sync.',
-    liveLink: 'https://spekachu.github.io/Word-Wanderer/',
-    repoLink: 'https://github.com/Spekachu/Word-Wanderer',
-    imgSrc: '/assets/project-screenshots/word-wanderer.png',
+    liveLink: 'https://spekachu.github.io/Wayword/',
+    repoLink: 'https://github.com/Spekachu/Wayword',
+    imgSrc: '/assets/project-screenshots/wayword.png',
     imgClassName: 'object-left-top',
     altText: 'Wayword interactive spatial vocabulary atlas across 7 languages',
     tags: ['React 18', 'Offline PWA', '7 Languages', '2,760 Words', 'SVG Doodles', 'Neural TTS Audio', 'Spaced Repetition'],
