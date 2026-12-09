@@ -10,6 +10,7 @@ const FEATURED_PROJECTS = [
     liveLink: 'https://spekachu.github.io/Word-Wanderer/',
     repoLink: 'https://github.com/Spekachu/Word-Wanderer',
     imgSrc: '/assets/project-screenshots/word-wanderer.png',
+    imgClassName: 'object-left-top',
     altText: 'Word Wanderer interactive spatial vocabulary atlas across 7 languages',
     tags: ['React 18', 'Offline PWA', '7 Languages', '2,578 Words', 'Neural TTS Audio', 'Spaced Repetition'],
   },
@@ -77,7 +78,9 @@ const ProjectsSection = () => {
                   <img
                     src={project.imgSrc}
                     alt={project.altText}
-                    className="w-full h-full object-cover min-h-[240px] group-hover:scale-[1.03] transition-transform duration-300"
+                    className={`w-full h-full object-cover ${
+                      project.imgClassName || 'object-center'
+                    } min-h-[240px] group-hover:scale-[1.03] transition-transform duration-300`}
                   />
                 </a>
 
