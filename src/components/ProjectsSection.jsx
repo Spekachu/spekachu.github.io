@@ -3,16 +3,15 @@ import { ExternalLink, ArrowUpRight } from 'lucide-react';
 
 const FEATURED_PROJECTS = [
   {
-    badge: 'Multilingual Constellation Atlas · React 18 PWA',
+    badge: 'Multilingual Spatial Atlas · React 18 + Vite PWA',
     title: 'Wayword',
     description:
-      'Offline-first spatial vocabulary atlas mapping 2,760 curated words & expressions across 7 languages (EN, DE, FR, ES, IT, PT, JA — with kana & romaji), 21 situational themes, and 30 CEFR constellations (A1–C2, including Connectors). Features an Archipelago Path & compact bird’s-eye mode, emoji & hand-drawn SVG doodle stickers, memory hooks, pastel highlights, spaced-repetition Quiz Mode, 38,600+ studio Neural TTS audio clips, and serverless QR/link device sync.',
+      'Offline-first spatial vocabulary atlas & sentence studio mapping 2,908 curated words & expressions across 7 languages (EN, DE, FR, ES, IT, PT, JA — with kana & romaji), 21 situational themes, and CEFR constellations (A1–C2). Features an Archipelago Path & compact bird’s-eye view, Draft Mode (live 7-language sentence drafting with 11 per-clause tenses, word drill mode & random sentence generator), hands-free Listening Trail, emoji & hand-drawn SVG doodle stickers, 3-mode spaced-repetition Quiz, 40,712 studio Neural TTS audio clips, and serverless QR/link sync.',
     liveLink: 'https://spekachu.github.io/Wayword/',
-    repoLink: 'https://github.com/Spekachu/Wayword',
     imgSrc: '/assets/project-screenshots/wayword.png',
     imgClassName: 'object-left-top',
     altText: 'Wayword interactive spatial vocabulary atlas across 7 languages',
-    tags: ['React 18', 'Offline PWA', '7 Languages', '2,760 Words', 'SVG Doodles', 'Neural TTS Audio', 'Spaced Repetition'],
+    tags: ['React 18', 'TypeScript', 'Vite 6', 'Offline PWA', '7 Languages', '2,908 Words', 'Draft Grammar Engine', 'Neural TTS Audio', 'Spaced Repetition'],
   },
   {
     badge: '3D Spatial Planning Studio · Angular 19 + Three.js',
@@ -114,15 +113,17 @@ const ProjectsSection = () => {
                       Live App
                       <ExternalLink className="w-3.5 h-3.5" />
                     </a>
-                    <a
-                      href={project.repoLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-[#dce7e1] dark:border-[#234338] text-sm font-medium text-[#0b2e23] dark:text-[#edf3f0] hover:bg-[#eef4f1] dark:hover:bg-[#162d25] transition-colors"
-                    >
-                      Source Code
-                      <ArrowUpRight className="w-4 h-4" />
-                    </a>
+                    {project.repoLink && (
+                      <a
+                        href={project.repoLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-[#dce7e1] dark:border-[#234338] text-sm font-medium text-[#0b2e23] dark:text-[#edf3f0] hover:bg-[#eef4f1] dark:hover:bg-[#162d25] transition-colors"
+                      >
+                        Source Code
+                        <ArrowUpRight className="w-4 h-4" />
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
