@@ -7,7 +7,7 @@ const FEATURED_PROJECTS = [
     title: 'Wayword',
     description:
       'Offline-first spatial vocabulary atlas & sentence studio mapping 2,908 curated words & expressions across 7 languages (EN, DE, FR, ES, IT, PT, JA — with kana & romaji), 21 situational themes, and CEFR constellations (A1–C2). Features an Archipelago Path & compact bird’s-eye view, Draft Mode (live 7-language sentence drafting with 11 per-clause tenses, word drill mode & random sentence generator), hands-free Listening Trail, emoji & hand-drawn SVG doodle stickers, 3-mode spaced-repetition Quiz, 40,712 studio Neural TTS audio clips, and serverless QR/link sync.',
-    liveLink: 'https://spekachu.github.io/Wayword/',
+    liveLink: 'https://wayword.spencerj921.workers.dev/',
     imgSrc: '/assets/project-screenshots/wayword.png',
     imgClassName: 'object-left-top',
     altText: 'Wayword interactive spatial vocabulary atlas across 7 languages',
