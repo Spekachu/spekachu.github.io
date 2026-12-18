@@ -7,7 +7,7 @@ const FEATURED_PROJECTS = [
     title: 'Wayword',
     description:
       'Offline-first spatial vocabulary atlas mapping 2,908 curated words & expressions across 7 languages (EN, DE, FR, ES, IT, PT, JA — with kana & romaji), 21 situational themes, and CEFR constellations (A1–C2). Features winding word trails with branching theme forks, casual side-quest reviews, a compact bird’s-eye view, hands-free Listening Trail, color highlights, emoji & hand-drawn SVG doodle mnemonics, 3-mode spaced-repetition Quiz, 40,712 studio Neural TTS audio clips, and serverless QR/link sync.',
-    liveLink: 'https://wayword.spenjo.workers.dev/',
+    liveLink: 'https://waywordatlas.com/',
     imgSrc: '/assets/project-screenshots/wayword.png',
     imgClassName: 'object-left-top',
     altText: 'Wayword interactive spatial vocabulary atlas across 7 languages',
