@@ -6,12 +6,12 @@ const FEATURED_PROJECTS = [
     badge: 'Multilingual Spatial Atlas · React 18 + Vite PWA',
     title: 'Wayword',
     description:
-      'Offline-first spatial vocabulary atlas mapping 4,200+ curated words & expressions across 7 languages (EN, DE, FR, ES, IT, PT, JA — with kana & romaji), 23 situational themes, 10 ordered Situation Lists, and CEFR constellations (A1–C2). Features winding word trails with branching theme forks, casual side-quest reviews, a compact bird’s-eye view, hands-free Listening Trail, color highlights, emoji & hand-drawn SVG doodle mnemonics, 3-mode spaced-repetition Quiz, 59,000+ studio Neural TTS audio clips, and serverless QR/link sync.',
+      'Offline-first spatial vocabulary atlas mapping 4,300+ curated words & expressions across 7 languages (EN, DE, FR, ES, IT, PT, JA — with kana & romaji), 23 situational themes, 10 ordered Dialogues, and CEFR constellations (A1–C2). Features winding word trails with branching theme forks, casual side-quest reviews, a compact bird’s-eye view, hands-free Listening Trail, color highlights, emoji & hand-drawn SVG doodle mnemonics, 3-mode spaced-repetition Quiz, 60,000+ studio Neural TTS audio clips, and serverless QR/link sync.',
     liveLink: 'https://waywordatlas.com/',
     imgSrc: '/assets/project-screenshots/wayword.png',
     imgClassName: 'object-left-top',
     altText: 'Wayword interactive spatial vocabulary atlas across 7 languages',
-    tags: ['React 18', 'TypeScript', 'Vite 6', 'Offline PWA', '7 Languages', '4,200+ Words', 'Neural TTS Audio', 'Spaced Repetition', 'Cloudflare Workers'],
+    tags: ['React 18', 'TypeScript', 'Vite 6', 'Offline PWA', '7 Languages', '4,300+ Words', 'Neural TTS Audio', 'Spaced Repetition', 'Cloudflare Workers'],
   },
   {
     badge: '3D Spatial Planning Studio · Angular 19 + Three.js',
